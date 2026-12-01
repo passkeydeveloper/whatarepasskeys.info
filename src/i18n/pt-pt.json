@@ -66,15 +66,43 @@
     "highlights": {
       "staysWithYou": {
         "title": "Uma chave fica consigo",
-        "body": "Essa chave fica consigo e não é partilhada com o website."
+        "body": "A chave privada da passkey fica consigo e não é partilhada com o website."
       },
       "websiteGetsKey": {
         "title": "O website recebe a chave associada",
-        "body": "O website armazena a chave associada, mas esta, por si só, não permite iniciar sessão."
+        "body": "O website armazena a chave pública associada, que por si só não permite iniciar sessão."
       },
       "workTogether": {
         "title": "Funcionam em conjunto",
-        "body": "Quando inicia sessão, o seu dispositivo usa a chave que guarda para confirmar a sua identidade. Nenhuma palavra-passe é enviada ou armazenada."
+        "body": "Quando inicia sessão, o seu dispositivo prova que tem a chave privada da passkey. O website usa a sua chave pública para verificar que possui a chave privada. Nenhuma palavra-passe é enviada ou armazenada."
+      }
+    },
+    "basic": {
+      "body": "As passkeys permitem iniciar sessão de forma rápida e segura sem criar, memorizar ou digitar uma palavra-passe. Cada passkey tem duas metades: uma é mantida em segredo no seu gestor de credenciais e a outra é armazenada pelo website. Mais tarde, as duas funcionam em conjunto para provar que é mesmo você.",
+      "highlights": {
+        "staysWithYou": {
+          "title": "Uma metade fica consigo",
+          "body": "O seu gestor de credenciais garante que mais ninguém tem acesso a esta metade, incluindo o website."
+        },
+        "websiteGetsKey": {
+          "title": "A outra metade é partilhada",
+          "body": "O website armazena a outra metade, que por si só não chega para iniciar sessão em seu nome."
+        },
+        "workTogether": {
+          "title": "Juntas, provam que é você",
+          "body": "Quando inicia sessão, usa o rosto, a impressão digital ou o PIN do dispositivo para permitir que o gestor de credenciais prove em segurança que tem a sua metade da passkey. O website verifica essa prova com a metade dele para confirmar que é mesmo você."
+        }
+      },
+      "illustrationAlt": "Duas metades de uma passkey que encaixam: a metade secreta é guardada no seu gestor de credenciais e a outra é armazenada pelo website. São precisas as duas para iniciar sessão.",
+      "diagram": {
+        "title": "Uma passkey. Duas metades.",
+        "secret": {
+          "title": "Metade do gestor de credenciais"
+        },
+        "other": {
+          "title": "Metade do website"
+        },
+        "caption": "São precisas as duas para iniciar sessão."
       }
     },
     "techCallout": {
@@ -106,7 +134,7 @@
     "steps": {
       "create": {
         "label": "Criar uma passkey",
-        "body": "O seu gestor de credenciais cria um par exclusivo de chaves, a sua passkey, para o website ou aplicação. Uma parte da passkey é partilhada com o website. A outra parte permanece armazenada em segurança no seu gestor de credenciais no seu dispositivo para confirmar a sua identidade. A sua parte nunca é partilhada nem armazenada pelo website ou aplicação."
+        "body": "O seu gestor de credenciais cria um par exclusivo de chaves, a sua passkey, para o website ou aplicação. Uma parte da passkey permanece armazenada em segurança no seu gestor de credenciais no seu dispositivo para confirmar a sua identidade. A sua parte nunca é partilhada nem armazenada pelo website ou aplicação. A outra parte é partilhada com o website."
       },
       "confirm": {
         "label": "Confirmar a sua identidade",
@@ -115,6 +143,13 @@
       "signedIn": {
         "label": "Sessão iniciada!",
         "body": "O seu dispositivo comprova a sua identidade junto do website de forma segura, sem nunca enviar uma palavra-passe pela internet."
+      }
+    },
+    "basic": {
+      "steps": {
+        "create": {
+          "body": "O seu gestor de credenciais cria uma passkey única, exclusivamente para esse website. A sua metade da passkey fica no seu gestor de credenciais e nunca é partilhada com o website ou aplicação. O website armazena a outra metade."
+        }
       }
     },
     "uniqueness": {

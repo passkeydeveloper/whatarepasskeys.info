@@ -66,15 +66,43 @@
     "highlights": {
       "staysWithYou": {
         "title": "One key stays with you",
-        "body": "That key stays with you and isn't shared with the website."
+        "body": "The passkey's private key stays with you and isn't shared with the website."
       },
       "websiteGetsKey": {
         "title": "The website gets the linked key",
-        "body": "The website stores the linked key, but it can't be used to sign in by itself."
+        "body": "The website stores the linked public key, which can't be used to sign in by itself."
       },
       "workTogether": {
         "title": "They work together",
-        "body": "When you sign in, your device uses its key to prove it's really you. No password is ever sent or stored."
+        "body": "When you sign in, your device proves that it owns the passkey's private key. The website uses its public key to verify your ownership of the private key. No password is ever sent or stored."
+      }
+    },
+    "basic": {
+      "body": "Passkeys let you sign in quickly and securely without creating, remembering, or typing a password. Each passkey has two halves: one is kept secret in your credential manager, and the other is stored by the website. Later, the two work together to prove you're you.",
+      "highlights": {
+        "staysWithYou": {
+          "title": "One half stays with you",
+          "body": "Your credential manager makes sure no one else gets access to this half, including the website."
+        },
+        "websiteGetsKey": {
+          "title": "The other half is shared",
+          "body": "The website stores the other half, which isn't enough on its own to sign in as you."
+        },
+        "workTogether": {
+          "title": "Together, they prove it's you",
+          "body": "When you sign in, you use your face, fingerprint, or device PIN to let the credential manager securely prove it holds your half of the passkey. The website checks this proof with its half to confirm that it's you. "
+        }
+      },
+      "illustrationAlt": "Two interlocking halves of a passkey: the secret half is kept in your credential manager, and the other half is stored by the website. Both are needed to sign you in.",
+      "diagram": {
+        "title": "One passkey. Two halves.",
+        "secret": {
+          "title": "Credential manager half"
+        },
+        "other": {
+          "title": "Website half"
+        },
+        "caption": "Both are needed to sign you in."
       }
     },
     "techCallout": {
@@ -106,7 +134,7 @@
     "steps": {
       "create": {
         "label": "Create a passkey",
-        "body": "Your credential manager creates a unique pair of keys, your passkey, for the website or app. One part of the passkey is shared with the website. The other part remains securely stored in your credential manager on your device to prove it's you. Your part is never shared or stored by the website or app."
+        "body": "Your credential manager creates a unique pair of keys, your passkey, for the website or app. One part of the passkey remains securely stored in your credential manager on your device to prove it's you. Your part is never shared or stored by the website or app. The other part is shared with the website." 
       },
       "confirm": {
         "label": "Confirm it's you",
@@ -115,6 +143,13 @@
       "signedIn": {
         "label": "You're signed in!",
         "body": "Your device securely proves it's you to the website, without ever sending a password over the internet."
+      }
+    },
+    "basic": {
+      "steps": {
+        "create": {
+          "body": "Your credential manager creates a unique passkey exclusively for that website. Your half of the passkey stays in your credential manager and is never shared with the website or app. The website stores the other half."
+        }
       }
     },
     "uniqueness": {
