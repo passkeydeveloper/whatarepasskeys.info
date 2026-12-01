@@ -152,8 +152,8 @@ const svgHeight = Math.max(340, labelBoxTop + labelBoxHeight + 22);
 
 // Basic mode illustration: two interlocking halves, each with a label.
 const halves = (basic ? [
-  { title: basic.diagram.secret.title, x: 95, y: 105 },
-  { title: basic.diagram.other.title, x: 225, y: 217 },
+  { title: basic.diagram.secret.title, x: 95, y: 105, textClass: 'fill-indigo-600 dark:fill-indigo-300' },
+  { title: basic.diagram.other.title, x: 225, y: 217, textClass: 'fill-emerald-700 dark:fill-emerald-300' },
 ] : []).map((half) => ({
   ...half,
   titleLines: wrapLabel(half.title, TITLE_MAX_CHARS),
@@ -195,10 +195,10 @@ const halves = (basic ? [
           <svg viewBox="0 0 320 300" class="consumer-only w-full max-w-xs" aria-label={basic.illustrationAlt} role="img" font-family="system-ui, sans-serif" text-anchor="middle">
             <title>{basic.illustrationAlt}</title>
             <text x="160" y="40" font-size="13" font-weight="600" class="fill-gray-500 dark:fill-gray-400">{basic.diagram.title}</text>
-            <path d="M22 64H180V148H120V256H22Q10 256 10 244V76Q10 64 22 64Z" fill="#4f46e5"/>
-            <path d="M200 64H298Q310 64 310 76V244Q310 256 298 256H140V168H200Z" fill="#047857"/>
+            <path d="M22 64H180V148H120V256H22Q10 256 10 244V76Q10 64 22 64Z" fill="#4f46e5" fill-opacity="0.1" stroke="#4f46e5" stroke-width="1.5"/>
+            <path d="M200 64H298Q310 64 310 76V244Q310 256 298 256H140V168H200Z" fill="#10b981" fill-opacity="0.1" stroke="#10b981" stroke-width="1.5"/>
             {halves.map((half) => (
-              <g fill="#ffffff">
+              <g class={half.textClass}>
                 <text font-size="14" font-weight="700">
                   {half.titleLines.map((line, i) => (
                     <tspan x={half.x} y={half.y + i * 16}>{line}</tspan>
