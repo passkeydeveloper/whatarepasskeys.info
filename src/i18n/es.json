@@ -66,15 +66,43 @@
     "highlights": {
       "staysWithYou": {
         "title": "Una clave se queda contigo",
-        "body": "Esa clave se queda contigo y no se comparte con el sitio web."
+        "body": "La clave privada de la passkey se queda contigo y no se comparte con el sitio web."
       },
       "websiteGetsKey": {
         "title": "El sitio web recibe la clave vinculada",
-        "body": "El sitio web almacena la clave vinculada, pero no puede utilizarse por sí sola para iniciar sesión."
+        "body": "El sitio web almacena la clave pública vinculada, que no puede utilizarse por sí sola para iniciar sesión."
       },
       "workTogether": {
         "title": "Trabajan juntas",
-        "body": "Al iniciar sesión, tu dispositivo usa su clave para demostrar que realmente eres tú. Nunca se envía ni se almacena ninguna contraseña."
+        "body": "Al iniciar sesión, tu dispositivo demuestra que posee la clave privada de la passkey. El sitio web usa su clave pública para verificar que tienes la clave privada. Nunca se envía ni se almacena ninguna contraseña."
+      }
+    },
+    "basic": {
+      "body": "Las passkeys te permiten iniciar sesión de forma rápida y segura sin tener que crear, recordar o escribir una contraseña. Cada passkey tiene dos mitades: una se guarda en secreto en tu gestor de credenciales y la otra la almacena el sitio web. Después, las dos trabajan juntas para demostrar que eres tú.",
+      "highlights": {
+        "staysWithYou": {
+          "title": "Una mitad se queda contigo",
+          "body": "Tu gestor de credenciales se asegura de que nadie más tenga acceso a esta mitad, ni siquiera el sitio web."
+        },
+        "websiteGetsKey": {
+          "title": "La otra mitad se comparte",
+          "body": "El sitio web almacena la otra mitad, que no basta por sí sola para iniciar sesión en tu nombre."
+        },
+        "workTogether": {
+          "title": "Juntas demuestran que eres tú",
+          "body": "Al iniciar sesión, usas tu rostro, huella dactilar o el PIN del dispositivo para permitir que el gestor de credenciales demuestre de forma segura que tiene tu mitad de la passkey. El sitio web comprueba esta prueba con su mitad para confirmar que eres tú."
+        }
+      },
+      "illustrationAlt": "Dos mitades entrelazadas de una passkey: la mitad secreta se guarda en tu gestor de credenciales y la otra la almacena el sitio web. Se necesitan las dos para iniciar sesión.",
+      "diagram": {
+        "title": "Una passkey. Dos mitades.",
+        "secret": {
+          "title": "Mitad del gestor de credenciales"
+        },
+        "other": {
+          "title": "Mitad del sitio web"
+        },
+        "caption": "Se necesitan las dos para iniciar sesión."
       }
     },
     "techCallout": {
@@ -106,7 +134,7 @@
     "steps": {
       "create": {
         "label": "Crea una passkey",
-        "body": "Tu gestor de credenciales genera un par de claves único, tu passkey, para el sitio web o la app. Una parte de la passkey se comparte con el sitio web. La otra parte permanece guardada de forma segura en el gestor de credenciales de tu dispositivo para demostrar que eres tú. Tu parte nunca se comparte ni se almacena en el sitio web o la app."
+        "body": "Tu gestor de credenciales genera un par de claves único, tu passkey, para el sitio web o la app. Una parte de la passkey permanece guardada de forma segura en el gestor de credenciales de tu dispositivo para demostrar que eres tú. Tu parte nunca se comparte ni se almacena en el sitio web o la app. La otra parte se comparte con el sitio web."
       },
       "confirm": {
         "label": "Confirma que eres tú",
@@ -115,6 +143,13 @@
       "signedIn": {
         "label": "Sesión iniciada",
         "body": "Tu dispositivo demuestra de forma segura ante el sitio web que eres tú, sin enviar nunca una contraseña a través de internet."
+      }
+    },
+    "basic": {
+      "steps": {
+        "create": {
+          "body": "Tu gestor de credenciales crea una passkey única exclusivamente para ese sitio web. Tu mitad de la passkey permanece en tu gestor de credenciales y nunca se comparte con el sitio web o la app. El sitio web almacena la otra mitad."
+        }
       }
     },
     "uniqueness": {

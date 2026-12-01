@@ -66,15 +66,43 @@
     "highlights": {
       "staysWithYou": {
         "title": "Une clé reste avec vous",
-        "body": "Cette clé reste avec vous et n'est pas partagée avec le site web."
+        "body": "La clé privée de la passkey reste avec vous et n'est pas partagée avec le site web."
       },
       "websiteGetsKey": {
         "title": "Le site web reçoit la clé associée",
-        "body": "Le site web stocke la clé associée, mais celle-ci ne peut pas servir à se connecter à elle seule."
+        "body": "Le site web stocke la clé publique associée, qui ne peut pas servir à se connecter à elle seule."
       },
       "workTogether": {
         "title": "Elles fonctionnent ensemble",
-        "body": "Lorsque vous vous connectez, votre appareil utilise sa clé pour prouver votre identité. Aucun mot de passe n'est jamais envoyé ni stocké."
+        "body": "Lorsque vous vous connectez, votre appareil prouve qu'il détient la clé privée de la passkey. Le site web utilise sa clé publique pour vérifier que vous possédez la clé privée. Aucun mot de passe n'est jamais envoyé ni stocké."
+      }
+    },
+    "basic": {
+      "body": "Les passkeys vous permettent de vous connecter rapidement et en toute sécurité, sans créer, mémoriser ou saisir de mot de passe. Chaque passkey se compose de deux moitiés : l'une est gardée secrète dans votre gestionnaire d'identifiants, l'autre est stockée par le site web. Ensuite, les deux fonctionnent ensemble pour prouver que c'est bien vous.",
+      "highlights": {
+        "staysWithYou": {
+          "title": "Une moitié reste avec vous",
+          "body": "Votre gestionnaire d'identifiants veille à ce que personne d'autre n'ait accès à cette moitié, pas même le site web."
+        },
+        "websiteGetsKey": {
+          "title": "L'autre moitié est partagée",
+          "body": "Le site web stocke l'autre moitié, qui ne suffit pas à elle seule pour se connecter à votre place."
+        },
+        "workTogether": {
+          "title": "Ensemble, elles prouvent que c'est vous",
+          "body": "Lorsque vous vous connectez, vous utilisez votre visage, votre empreinte digitale ou le code PIN de l'appareil pour permettre au gestionnaire d'identifiants de prouver en toute sécurité qu'il détient votre moitié de la passkey. Le site web vérifie cette preuve avec sa moitié pour confirmer que c'est bien vous."
+        }
+      },
+      "illustrationAlt": "Deux moitiés imbriquées d'une passkey : la moitié secrète est conservée dans votre gestionnaire d'identifiants et l'autre est stockée par le site web. Les deux sont nécessaires pour vous connecter.",
+      "diagram": {
+        "title": "Une passkey. Deux moitiés.",
+        "secret": {
+          "title": "Moitié du gestionnaire"
+        },
+        "other": {
+          "title": "Moitié du site web"
+        },
+        "caption": "Il faut les deux pour vous connecter."
       }
     },
     "techCallout": {
@@ -106,7 +134,7 @@
     "steps": {
       "create": {
         "label": "Créer une passkey",
-        "body": "Votre gestionnaire d'identifiants crée une paire de clés unique—votre passkey—pour le site web ou l'application. Une partie de la passkey est partagée avec le site web. L'autre reste stockée en toute sécurité dans votre gestionnaire d'identifiants sur votre appareil pour prouver votre identité. Votre partie n'est jamais partagée ni stockée par le site web ou l'application."
+        "body": "Votre gestionnaire d'identifiants crée une paire de clés unique—votre passkey—pour le site web ou l'application. Une partie de la passkey reste stockée en toute sécurité dans votre gestionnaire d'identifiants sur votre appareil pour prouver votre identité. Votre partie n'est jamais partagée ni stockée par le site web ou l'application. L'autre partie est partagée avec le site web."
       },
       "confirm": {
         "label": "Confirmez votre identité",
@@ -115,6 +143,13 @@
       "signedIn": {
         "label": "Vous êtes connecté",
         "body": "Votre appareil prouve votre identité auprès du site web en toute sécurité, sans jamais envoyer de mot de passe sur Internet."
+      }
+    },
+    "basic": {
+      "steps": {
+        "create": {
+          "body": "Votre gestionnaire d'identifiants crée une passkey unique, réservée à ce site web. Votre moitié de la passkey reste dans votre gestionnaire d'identifiants et n'est jamais partagée avec le site web ou l'application. Le site web stocke l'autre moitié."
+        }
       }
     },
     "uniqueness": {

@@ -66,15 +66,43 @@
     "highlights": {
       "staysWithYou": {
         "title": "Ein Schlüssel bleibt bei Ihnen",
-        "body": "Dieser Schlüssel bleibt bei Ihnen und wird nicht mit der Website geteilt."
+        "body": "Der private Schlüssel des Passkeys bleibt bei Ihnen und wird nicht mit der Website geteilt."
       },
       "websiteGetsKey": {
         "title": "Die Website erhält den verknüpften Schlüssel",
-        "body": "Die Website speichert den verknüpften Schlüssel, dieser kann jedoch allein nicht zur Anmeldung verwendet werden."
+        "body": "Die Website speichert den verknüpften öffentlichen Schlüssel, der allein nicht zur Anmeldung verwendet werden kann."
       },
       "workTogether": {
         "title": "Sie arbeiten zusammen",
-        "body": "Wenn Sie sich anmelden, nutzt Ihr Gerät seinen Schlüssel, um zu beweisen, dass Sie es wirklich sind. Es wird niemals ein Passwort gesendet oder gespeichert."
+        "body": "Beim Anmelden beweist Ihr Gerät, dass es den privaten Schlüssel des Passkeys besitzt. Die Website prüft diesen Besitz mit ihrem öffentlichen Schlüssel. Es wird niemals ein Passwort gesendet oder gespeichert."
+      }
+    },
+    "basic": {
+      "body": "Mit Passkeys können Sie sich schnell und sicher anmelden, ohne ein Passwort erstellen, sich merken oder eingeben zu müssen. Jeder Passkey besteht aus zwei Hälften: Eine wird geheim in Ihrem Passwort-Manager aufbewahrt, die andere speichert die Website. Später wirken beide zusammen, um zu beweisen, dass Sie es sind.",
+      "highlights": {
+        "staysWithYou": {
+          "title": "Eine Hälfte bleibt bei Ihnen",
+          "body": "Ihr Passwort-Manager sorgt dafür, dass niemand sonst Zugriff auf diese Hälfte erhält, auch nicht die Website."
+        },
+        "websiteGetsKey": {
+          "title": "Die andere Hälfte wird geteilt",
+          "body": "Die Website speichert die andere Hälfte, die allein nicht ausreicht, um sich als Sie anzumelden."
+        },
+        "workTogether": {
+          "title": "Zusammen beweisen sie, dass Sie es sind",
+          "body": "Beim Anmelden erlauben Sie dem Passwort-Manager per Gesicht, Fingerabdruck oder Geräte-PIN, sicher zu beweisen, dass er Ihre Hälfte des Passkeys besitzt. Die Website prüft diesen Beweis mit ihrer Hälfte und bestätigt so, dass Sie es sind."
+        }
+      },
+      "illustrationAlt": "Zwei ineinandergreifende Hälften eines Passkeys: Die geheime Hälfte wird in Ihrem Passwort-Manager aufbewahrt, die andere speichert die Website. Zur Anmeldung werden beide benötigt.",
+      "diagram": {
+        "title": "Ein Passkey. Zwei Hälften.",
+        "secret": {
+          "title": "Hälfte im Passwort-Manager"
+        },
+        "other": {
+          "title": "Hälfte der Website"
+        },
+        "caption": "Zur Anmeldung braucht es beide."
       }
     },
     "techCallout": {
@@ -106,7 +134,7 @@
     "steps": {
       "create": {
         "label": "Einen Passkey erstellen",
-        "body": "Ihr Passwort-Manager erstellt ein individuelles Schlüsselpaar – Ihren Passkey – für die Website oder App. Ein Teil des Passkeys wird mit der Website geteilt. Der andere Teil bleibt sicher in Ihrem Passwort-Manager auf Ihrem Gerät gespeichert, um Ihre Identität zu bestätigen. Ihr Teil wird niemals an die Website oder App übertragen oder dort gespeichert."
+        "body": "Ihr Passwort-Manager erstellt ein individuelles Schlüsselpaar – Ihren Passkey – für die Website oder App. Ein Teil des Passkeys bleibt sicher in Ihrem Passwort-Manager auf Ihrem Gerät gespeichert, um Ihre Identität zu bestätigen. Ihr Teil wird niemals an die Website oder App übertragen oder dort gespeichert. Der andere Teil wird mit der Website geteilt."
       },
       "confirm": {
         "label": "Bestätigen, dass Sie es sind",
@@ -115,6 +143,13 @@
       "signedIn": {
         "label": "Sie sind angemeldet",
         "body": "Ihr Gerät bestätigt der Website sicher Ihre Identität, ohne jemals ein Passwort über das Internet zu übertragen."
+      }
+    },
+    "basic": {
+      "steps": {
+        "create": {
+          "body": "Ihr Passwort-Manager erstellt einen individuellen Passkey ausschließlich für diese Website. Ihre Hälfte des Passkeys bleibt in Ihrem Passwort-Manager und wird niemals an die Website oder App weitergegeben. Die andere Hälfte speichert die Website."
+        }
       }
     },
     "uniqueness": {
