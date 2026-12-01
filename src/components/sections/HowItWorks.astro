@@ -9,6 +9,8 @@ interface Props {
 }
 const { t } = Astro.props;
 const h = t.howItWorks;
+// Basic mode can override a step's body. A locale without the override
+// shows the same text in both modes.
 
 const steps = [
   { key: 'create',   Icon: KeyRound   },
@@ -48,7 +50,8 @@ const signedIn = { key: 'signedIn', Icon: ShieldCheck } as const;
                 <h3 id={`how-it-works-${camelToKebab(step.key)}`} class="text-lg font-bold text-gray-900 dark:text-gray-50 mt-1 mb-1 scroll-mt-24">
                   {(h.steps as any)[step.key].label}
                 </h3>
-                <RichText class="text-gray-600 dark:text-gray-400" text={(h.steps as any)[step.key].body} />
+                {h.basic?.steps[step.key] && <RichText class="consumer-only text-gray-600 dark:text-gray-400" text={h.basic.steps[step.key].body} />}
+                <RichText class={`${h.basic?.steps[step.key] ? 'technical-only ' : ''}text-gray-600 dark:text-gray-400`} text={(h.steps as any)[step.key].body} />
               </div>
             </div>
           </div>
@@ -126,6 +129,8 @@ const signedIn = { key: 'signedIn', Icon: ShieldCheck } as const;
     reposition();
     window.addEventListener('resize', reposition);
     desktop.addEventListener('change', reposition);
+    // Switching Basic/Advanced changes card text, and so card height.
+    new MutationObserver(reposition).observe(document.documentElement, { attributes: true, attributeFilter: ['data-mode'] });
     document.fonts?.ready?.then(reposition);
     // The scroll-reveal transition (opacity/translateY) briefly shifts these
     // elements; settle into the final position once it finishes.

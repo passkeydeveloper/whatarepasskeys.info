@@ -134,7 +134,7 @@
     "steps": {
       "create": {
         "label": "Create a passkey",
-        "body": "Your credential manager creates a unique pair of keys, your passkey, for the website or app. One part of the passkey is shared with the website. The other part remains securely stored in your credential manager on your device to prove it's you. Your part is never shared or stored by the website or app."
+        "body": "Your credential manager creates a unique pair of keys, your passkey, for the website or app. One part of the passkey remains securely stored in your credential manager on your device to prove it's you. Your part is never shared or stored by the website or app. The other part is shared with the website." 
       },
       "confirm": {
         "label": "Confirm it's you",
@@ -143,6 +143,13 @@
       "signedIn": {
         "label": "You're signed in!",
         "body": "Your device securely proves it's you to the website, without ever sending a password over the internet."
+      }
+    },
+    "basic": {
+      "steps": {
+        "create": {
+          "body": "Your credential manager creates a unique passkey exclusively for that website. Your half of the passkey stays in your credential manager and is never shared with the website or app. The website stores the other half."
+        }
       }
     },
     "uniqueness": {
